@@ -1,0 +1,31 @@
+[0;1;32m●[0m docker.service - Docker Application Container Engine
+   Loaded: loaded (/lib/systemd/system/docker.service; enabled; vendor preset: enabled)
+   Active: [0;1;32mactive (running)[0m since Fri 2026-03-27 16:34:20 CST; 8min ago
+     Docs: https://docs.docker.com
+ Main PID: 1090 (dockerd)
+    Tasks: 117
+   CGroup: /system.slice/docker.service
+           ├─ 1090 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+           ├─ 2232 /usr/bin/docker-proxy -proto tcp -host-ip 0.0.0.0 -host-port 714 -container-ip 172.20.0.2 -container-port 6379
+           ├─ 2240 /usr/bin/docker-proxy -proto tcp -host-ip :: -host-port 714 -container-ip 172.20.0.2 -container-port 6379
+           ├─ 2298 /usr/bin/docker-proxy -proto tcp -host-ip 0.0.0.0 -host-port 443 -container-ip 172.20.0.6 -container-port 443
+           ├─ 2307 /usr/bin/docker-proxy -proto tcp -host-ip :: -host-port 443 -container-ip 172.20.0.6 -container-port 443
+           ├─ 2445 /usr/bin/docker-proxy -proto tcp -host-ip 0.0.0.0 -host-port 8888 -container-ip 172.20.0.6 -container-port 80
+           ├─ 2450 /usr/bin/docker-proxy -proto tcp -host-ip :: -host-port 8888 -container-ip 172.20.0.6 -container-port 80
+           ├─15756 /usr/bin/docker-proxy -proto tcp -host-ip 0.0.0.0 -host-port 8848 -container-ip 172.20.0.4 -container-port 8848
+           ├─15763 /usr/bin/docker-proxy -proto tcp -host-ip :: -host-port 8848 -container-ip 172.20.0.4 -container-port 8848
+           ├─16949 /usr/bin/docker-proxy -proto tcp -host-ip 0.0.0.0 -host-port 6688 -container-ip 172.20.0.5 -container-port 6688
+           ├─16961 /usr/bin/docker-proxy -proto tcp -host-ip :: -host-port 6688 -container-ip 172.20.0.5 -container-port 6688
+           ├─17909 /usr/bin/docker-proxy -proto tcp -host-ip 0.0.0.0 -host-port 8088 -container-ip 172.20.0.7 -container-port 8088
+           └─17917 /usr/bin/docker-proxy -proto tcp -host-ip :: -host-port 8088 -container-ip 172.20.0.7 -container-port 8088
+
+Mar 27 16:42:32 iZbp195x7bi7b43vi71qdaZ dockerd[1090]: time="2026-03-27T16:42:32.128902714+08:00" level=info msg="No non-localhost DNS nameservers are left in resolv.conf. Using default external servers: [nameserver 8.8.8.8 nameserver 8.8.4.4]"
+Mar 27 16:42:32 iZbp195x7bi7b43vi71qdaZ dockerd[1090]: time="2026-03-27T16:42:32.128929565+08:00" level=info msg="IPv6 enabled; Adding default IPv6 external servers: [nameserver 2001:4860:4860::8888 nameserver 2001:4860:4860::8844]"
+Mar 27 16:42:40 iZbp195x7bi7b43vi71qdaZ dockerd[1090]: time="2026-03-27T16:42:40.527409101+08:00" level=info msg="No non-localhost DNS nameservers are left in resolv.conf. Using default external servers: [nameserver 8.8.8.8 nameserver 8.8.4.4]"
+Mar 27 16:42:40 iZbp195x7bi7b43vi71qdaZ dockerd[1090]: time="2026-03-27T16:42:40.527443787+08:00" level=info msg="IPv6 enabled; Adding default IPv6 external servers: [nameserver 2001:4860:4860::8888 nameserver 2001:4860:4860::8844]"
+Mar 27 16:42:42 iZbp195x7bi7b43vi71qdaZ dockerd[1090]: time="2026-03-27T16:42:42.736154080+08:00" level=info msg="ignoring event" container=5027089198c664ebdff6e43e0d205bc691290aabdeaf544f1617cd025af1fdc1 module=libcontainerd namespace=moby topic=/tasks/delete type="*events.TaskDelete"
+Mar 27 16:42:52 iZbp195x7bi7b43vi71qdaZ dockerd[1090]: time="2026-03-27T16:42:52.999847344+08:00" level=info msg="Container failed to exit within 10s of signal 15 - using the force" container=8a0eb8f00d6152ec606fe2b047ee0006f119526be3c0947f8fa2b98ce0e3f2da
+Mar 27 16:42:53 iZbp195x7bi7b43vi71qdaZ dockerd[1090]: time="2026-03-27T16:42:53.071889773+08:00" level=info msg="ignoring event" container=8a0eb8f00d6152ec606fe2b047ee0006f119526be3c0947f8fa2b98ce0e3f2da module=libcontainerd namespace=moby topic=/tasks/delete type="*events.TaskDelete"
+Mar 27 16:42:53 iZbp195x7bi7b43vi71qdaZ dockerd[1090]: time="2026-03-27T16:42:53.078883614+08:00" level=warning msg="ShouldRestart failed, container will not be restarted" container=8a0eb8f00d6152ec606fe2b047ee0006f119526be3c0947f8fa2b98ce0e3f2da daemonShuttingDown=false error="restart canceled" execDuration=1m41.483096743s exitStatus="{137 2026-03-27 08:42:53.065475073 +0000 UTC}" hasBeenManuallyStopped=true restartCount=0
+Mar 27 16:42:53 iZbp195x7bi7b43vi71qdaZ dockerd[1090]: time="2026-03-27T16:42:53.190554521+08:00" level=info msg="No non-localhost DNS nameservers are left in resolv.conf. Using default external servers: [nameserver 8.8.8.8 nameserver 8.8.4.4]"
+Mar 27 16:42:53 iZbp195x7bi7b43vi71qdaZ dockerd[1090]: time="2026-03-27T16:42:53.190584196+08:00" level=info msg="IPv6 enabled; Adding default IPv6 external servers: [nameserver 2001:4860:4860::8888 nameserver 2001:4860:4860::8844]"

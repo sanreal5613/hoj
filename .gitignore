@@ -1,0 +1,37 @@
+# 数据目录（不提交）
+hoj/data/
+/data/
+/mysql/
+/redis/
+/nacos/
+/rocketmq/
+/elasticsearch/
+/log/
+/logs/
+/tmp/
+/upload/
+/uploads/
+/files/
+/attachments/
+
+# 大文件
+*.mkv
+*.mp4
+*.avi
+*.zip
+*.tar.gz
+*.tar
+*.gz
+
+# 环境配置
+.env
+.env.local
+.env.production
+application-*.yml
+!application.yml
+
+# 日志文件
+*.log
+*.log.*
+log/
+logs/
